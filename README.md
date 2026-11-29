@@ -1,14 +1,13 @@
-# Mayar Youness Portfolio
+# Mayar Youness — Portfolio
 
-Personal portfolio for Mayar Youness, Data Analyst and BI Developer in Cairo.
+A personal portfolio for Mayar Youness, Data Analyst and BI Developer in Cairo, Egypt.
 
-## Live preview
+The site is a lightweight, responsive static page with a custom CSS 3D dashboard illustration, pointer-responsive depth, and reduced-motion support. It has no build step or external runtime dependencies.
 
-Open `index.html` in a browser, or enable GitHub Pages from the repository's **Settings > Pages** menu.
+## Preview locally
 
-## Highlights
+Open `index.html` in a browser.
 
-- 200.1% of the Q3 2026 sales target
-- 40% fewer e-commerce returns
-- 30% higher e-commerce channel sales
-- Central dashboard serving five group companies
+## Publish with GitHub Pages
+
+In the repository, open **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
